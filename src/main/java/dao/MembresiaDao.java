@@ -29,7 +29,7 @@ public class MembresiaDao {
     public Membresia obtenerUltimaMembresiaSocio(int idSocio) {
         String sql = "SELECT TOP 1 m.*, p.nombre as nombre_plan, CONCAT(s.nombres, ' ', s.apellidos) as nombre_socio, s.documento as doc_socio " +
                 "FROM membresia m " +
-                "INNER JOIN plan p ON m.id_plan = p.id_plan " +
+                "INNER JOIN plann p ON m.id_plan = p.id_plan " +
                 "INNER JOIN socio s ON m.id_socio = s.id_socio " +
                 "WHERE m.id_socio = ? " +
                 "ORDER BY m.fecha_fin DESC, m.id_membresia DESC";
@@ -49,7 +49,7 @@ public class MembresiaDao {
     public Membresia obtenerMembresiaVigenteSocio(int idSocio) {
         String sql = "SELECT TOP 1 m.*, p.nombre as nombre_plan, CONCAT(s.nombres, ' ', s.apellidos) as nombre_socio, s.documento as doc_socio " +
                 "FROM membresia m " +
-                "INNER JOIN plan p ON m.id_plan = p.id_plan " +
+                "INNER JOIN plann p ON m.id_plan = p.id_plan " +
                 "INNER JOIN socio s ON m.id_socio = s.id_socio " +
                 "WHERE m.id_socio = ? AND m.fecha_fin >= CAST(GETDATE() AS DATE) " +
                 "ORDER BY m.fecha_fin DESC, m.id_membresia DESC";
@@ -70,7 +70,7 @@ public class MembresiaDao {
         List<Membresia> lista = new ArrayList<>();
         String sql = "SELECT m.*, p.nombre as nombre_plan, CONCAT(s.nombres, ' ', s.apellidos) as nombre_socio, s.documento as doc_socio " +
                 "FROM membresia m " +
-                "INNER JOIN plan p ON m.id_plan = p.id_plan " +
+                "INNER JOIN plann p ON m.id_plan = p.id_plan " +
                 "INNER JOIN socio s ON m.id_socio = s.id_socio " +
                 "WHERE m.id_socio = ? " +
                 "ORDER BY m.fecha_inicio DESC";
@@ -92,7 +92,7 @@ public class MembresiaDao {
         List<Membresia> lista = new ArrayList<>();
         String sql = "SELECT m.*, p.nombre as nombre_plan, CONCAT(s.nombres, ' ', s.apellidos) as nombre_socio, s.documento as doc_socio " +
                 "FROM membresia m " +
-                "INNER JOIN plan p ON m.id_plan = p.id_plan " +
+                "INNER JOIN plann p ON m.id_plan = p.id_plan " +
                 "INNER JOIN socio s ON m.id_socio = s.id_socio " +
                 "INNER JOIN (" +
                 "   SELECT id_socio, MAX(id_membresia) as max_id FROM membresia GROUP BY id_socio" +
@@ -120,7 +120,7 @@ public class MembresiaDao {
         List<Membresia> lista = new ArrayList<>();
         String sql = "SELECT m.*, p.nombre as nombre_plan, CONCAT(s.nombres, ' ', s.apellidos) as nombre_socio, s.documento as doc_socio " +
                 "FROM membresia m " +
-                "INNER JOIN plan p ON m.id_plan = p.id_plan " +
+                "INNER JOIN plann p ON m.id_plan = p.id_plan " +
                 "INNER JOIN socio s ON m.id_socio = s.id_socio " +
                 "INNER JOIN (" +
                 "   SELECT id_socio, MAX(id_membresia) as max_id FROM membresia GROUP BY id_socio" +

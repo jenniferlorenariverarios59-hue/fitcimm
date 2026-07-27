@@ -14,7 +14,7 @@ public class ReporteDao {
     public List<RecaudoPlanDTO> obtenerRecaudoPorPlan(LocalDate fechaInicio, LocalDate fechaFin) {
         List<RecaudoPlanDTO> lista = new ArrayList<>();
         String sql = "SELECT p.id_plan, p.nombre AS nombre_plan, COUNT(m.id_membresia) AS total_ventas, COALESCE(SUM(m.valor_pagado), 0) AS total_recaudado " +
-                "FROM plan p " +
+                "FROM plann p " +
                 "LEFT JOIN membresia m ON p.id_plan = m.id_plan AND m.fecha_inicio BETWEEN ? AND ? " +
                 "GROUP BY p.id_plan, p.nombre " +
                 "ORDER BY total_recaudado DESC";
@@ -40,7 +40,7 @@ public class ReporteDao {
     // RF-17: Reporte del plan más vendido del mes.
     public RecaudoPlanDTO obtenerPlanMasVendidoMes(int mes, int anio) {
         String sql = "SELECT TOP 1 p.id_plan, p.nombre AS nombre_plan, COUNT(m.id_membresia) AS total_ventas, COALESCE(SUM(m.valor_pagado), 0) AS total_recaudado " +
-                "FROM plan p " +
+                "FROM plann p " +
                 "INNER JOIN membresia m ON p.id_plan = m.id_plan " +
                 "WHERE MONTH(m.fecha_inicio) = ? AND YEAR(m.fecha_inicio) = ? " +
                 "GROUP BY p.id_plan, p.nombre " +

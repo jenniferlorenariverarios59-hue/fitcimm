@@ -1,6 +1,6 @@
 package modelo.dto;
 
-public class RecaudoPlanDTO {
+public class  RecaudoPlanDTO {
     private int idPlan;
     private String nombrePlan;
     private int totalVentas;
