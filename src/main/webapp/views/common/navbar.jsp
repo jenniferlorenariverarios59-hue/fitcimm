@@ -2,14 +2,14 @@
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm border-bottom border-primary">
     <div class="container-fluid px-4">
         <a class="navbar-brand font-weight-bold d-flex items-center gap-2" href="${pageContext.request.contextPath}/index.jsp">
-            <i class="fas fa-dumbbell text-warning me-2"></i>
+            <i class="fas fa-dumbbell text-primary me-2"></i>
             <span class="fw-bold tracking-wide">FitCIMM</span>
-            <span class="badge bg-warning text-dark fs-7 ms-1">Gimnasio</span>
+            <span class="badge bg-primary text-white fs-7 ms-1">Gimnasio</span>
         </a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
             <span class="navbar-toggler-icon"></span>
         </button>
-        
+
         <div class="collapse navbar-collapse" id="navbarMain">
             <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                 <li class="nav-item">
@@ -39,7 +39,7 @@
                 </li>
             </ul>
             <div class="d-flex align-items-center gap-2">
-                <a href="${pageContext.request.contextPath}/membresias?accion=vender" class="btn btn-outline-warning btn-sm fw-bold">
+                <a href="${pageContext.request.contextPath}/membresias?accion=vender" class="btn btn-primary text-white btn-sm fw-bold shadow-sm">
                     <i class="fas fa-cart-plus me-1"></i> Vender Membresía
                 </a>
             </div>

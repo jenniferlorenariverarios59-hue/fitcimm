@@ -21,11 +21,11 @@
 
     <div class="d-flex justify-content-between align-items-center mb-4">
         <div>
-            <h2 class="fw-bold mb-0 text-dark"><i class="fas fa-tags text-warning me-2"></i> Administración de Planes (RF-07)</h2>
+            <h2 class="fw-bold mb-0 text-dark"><i class="fas fa-tags text-primary me-2"></i> Administración de Planes</h2>
             <p class="text-muted small mb-0">Catálogo de planes ofertados, duración en días y tarifas vigentes.</p>
         </div>
         <div>
-            <a href="${pageContext.request.contextPath}/planes?accion=nuevo" class="btn btn-warning text-dark fw-bold shadow-sm">
+            <a href="${pageContext.request.contextPath}/planes?accion=nuevo" class="btn btn-primary text-white fw-bold shadow-sm">
                 <i class="fas fa-plus-circle me-1"></i> Crear Nuevo Plan
             </a>
         </div>

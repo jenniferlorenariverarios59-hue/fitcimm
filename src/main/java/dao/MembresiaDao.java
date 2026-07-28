@@ -115,6 +115,17 @@ public class MembresiaDao {
         return lista;
     }
 
+
+
+
+
+
+
+
+
+
+
+
     // RF-15: Reporte de socios activos con membresía vigente
     public List<Membresia> listarSociosActivosVigentes() {
         List<Membresia> lista = new ArrayList<>();

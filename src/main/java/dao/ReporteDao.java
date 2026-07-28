@@ -56,7 +56,7 @@ public class ReporteDao {
                 dto.setNombrePlan(rs.getString("nombre_plan"));
                 dto.setTotalVentas(rs.getInt("total_ventas"));
                 dto.setTotalRecaudado(rs.getDouble("total_recaudado"));
-                return dto;
+                 return dto;
             }
         } catch (SQLException e) {
             System.err.println("Error al obtener el plan más vendido del mes: " + e.getMessage());

@@ -15,7 +15,7 @@
     <style>
         body { font-family: 'Poppins', sans-serif; background-color: #0f172a; color: white; min-height: 100vh; display: flex; flex-direction: column; }
         .terminal-card { background-color: #1e293b; border: 1px solid #334155; border-radius: 1rem; box-shadow: 0 10px 25px rgba(0,0,0,0.5); }
-        .btn-checkin { background: linear-gradient(135deg, #10b981 0%, #059669 100%); color: white; border: none; font-weight: 700; font-size: 1.2rem; }
+        .btn-checkin { background: linear-gradient(135deg, #10b981 0%, #49b695 100%); color: white; border: none; font-weight: 700; font-size: 1.2rem; }
         .btn-checkin:hover { background: linear-gradient(135deg, #059669 0%, #047857 100%); color: white; }
     </style>
 </head>
@@ -28,7 +28,7 @@
         <div class="col-md-7">
 
             <div class="text-center mb-4">
-                <h1 class="fw-bold text-warning"><i class="fas fa-id-card me-2"></i> Recepción FitCIMM</h1>
+                <h1 class="fw-bold text-primary"><i class="fas fa-id-card me-2"></i> Recepción FitCIMM</h1>
                 <p class="text-light opacity-75">Digite el documento del socio para registrar el acceso diario (RF-12)</p>
             </div>
 
@@ -38,7 +38,9 @@
                     <div class="mb-4">
                         <label for="documento" class="form-label text-light fw-bold fs-5 mb-2">Número de Documento del Socio:</label>
                         <div class="input-group input-group-lg">
-                            <span class="input-group-text bg-dark text-warning border-secondary"><i class="fas fa-barcode fs-4"></i></span>
+                            <span class="input-group-text bg-dark border-secondary">
+                          <i class="fas fa-barcode fs-4 text-primary"></i>
+                           </span>
                             <input type="text" class="form-control bg-dark text-white border-secondary fs-4 text-center fw-bold" id="documento" name="documento" placeholder="Ingrese documento aquí..." autofocus required>
                         </div>
                     </div>

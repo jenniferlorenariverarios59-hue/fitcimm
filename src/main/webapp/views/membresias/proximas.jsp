@@ -21,11 +21,11 @@
 
     <div class="d-flex justify-content-between align-items-center mb-4">
         <div>
-            <h2 class="fw-bold mb-0 text-dark"><i class="fas fa-exclamation-circle text-warning me-2"></i> Socios con Membresía Próxima a Vencer (RF-11)</h2>
+            <h2 class="fw-bold mb-0 text-dark"><i class="fas fa-exclamation-circle text-primary me-2"></i> Socios con Membresía Próxima a Vencer </h2>
             <p class="text-muted small mb-0">Listado de socios cuya membresía vence dentro de los próximos 5 días para gestión de renovación.</p>
         </div>
         <div>
-            <a href="${pageContext.request.contextPath}/membresias?accion=vender" class="btn btn-warning text-dark fw-bold shadow-sm">
+            <a href="${pageContext.request.contextPath}/membresias?accion=vender" class="btn btn-primary text-white fw-bold shadow-sm">
                 <i class="fas fa-cart-plus me-1"></i> Nueva Renovación
             </a>
         </div>
